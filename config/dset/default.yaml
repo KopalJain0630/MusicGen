@@ -1,0 +1,15 @@
+# @package __global__
+
+# WARNING: This is a base configuration file shared across ALL solvers in AudioCraft
+# Please don't update this file directly. Instead use distinct configuration files
+# to override the below configuration.
+datasource:
+  train: egs/example
+  valid: egs/example
+  evaluate: egs/example
+  generate: egs/example
+
+  #train: ???
+  #valid: ???
+  #evaluate: ???
+  #generate: ???
